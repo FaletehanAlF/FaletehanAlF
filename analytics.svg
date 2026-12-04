@@ -130,13 +130,13 @@
   <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite"/>
 </circle>
 <!-- ROWS-START -->
-<!-- ROW 1 : TypeScript 55.0% -->
+<!-- ROW 1 : TypeScript 55.3% -->
 <clipPath id="barClip1"><rect x="60" y="166" width="370" height="10" rx="5"/></clipPath>
 <g class="slideL" style="animation-delay:0.30s">
   <text x="60" y="158" class="rank">01</text>
   <circle cx="84" cy="154" r="4.5" fill="#3178C6" filter="url(#anaGlow)"/>
   <text x="98" y="158" class="stat-label">TYPESCRIPT</text>
-  <text x="398" y="158" text-anchor="end" class="pct">55.0%</text>
+  <text x="398" y="158" text-anchor="end" class="pct">55.3%</text>
   <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjIuNjcgNDdoOTkuNjd2NzMuNjdIMjIuNjd6Ii8+PHBhdGggZGF0YS1uYW1lPSJvcmlnaW5hbCIgZmlsbD0iIzAwN2FjYyIgZD0iTTEuNSA2My45MXY2Mi41aDEyNXYtMTI1SDEuNXptMTAwLjczLTVhMTUuNTYgMTUuNTYgMCAwMTcuODIgNC41IDIwLjU4IDIwLjU4IDAgMDEzIDRjMCAuMTYtNS40IDMuODEtOC42OSA1Ljg1LS4xMi4wOC0uNi0uNDQtMS4xMy0xLjIzYTcuMDkgNy4wOSAwIDAwLTUuODctMy41M2MtMy43OS0uMjYtNi4yMyAxLjczLTYuMjEgNWE0LjU4IDQuNTggMCAwMC41NCAyLjM0Yy44MyAxLjczIDIuMzggMi43NiA3LjI0IDQuODYgOC45NSAzLjg1IDEyLjc4IDYuMzkgMTUuMTYgMTAgMi42NiA0IDMuMjUgMTAuNDYgMS40NSAxNS4yNC0yIDUuMi02LjkgOC43My0xMy44MyA5LjlhMzguMzIgMzguMzIgMCAwMS05LjUyLS4xIDIzIDIzIDAgMDEtMTIuNzItNi42M2MtMS4xNS0xLjI3LTMuMzktNC41OC0zLjI1LTQuODJhOS4zNCA5LjM0IDAgMDExLjE1LS43M0w4MiAxMDFsMy41OS0yLjA4Ljc1IDEuMTFhMTYuNzggMTYuNzggMCAwMDQuNzQgNC41NGM0IDIuMSA5LjQ2IDEuODEgMTIuMTYtLjYyYTUuNDMgNS40MyAwIDAwLjY5LTYuOTJjLTEtMS4zOS0zLTIuNTYtOC41OS01LTYuNDUtMi43OC05LjIzLTQuNS0xMS43Ny03LjI0YTE2LjQ4IDE2LjQ4IDAgMDEtMy40My02LjI1IDI1IDI1IDAgMDEtLjIyLThjMS4zMy02LjIzIDYtMTAuNTggMTIuODItMTEuODdhMzEuNjYgMzEuNjYgMCAwMTkuNDkuMjZ6bS0yOS4zNCA1LjI0djUuMTJINTYuNjZ2NDYuMjNINDUuMTVWNjkuMjZIMjguODh2LTVhNDkuMTkgNDkuMTkgMCAwMS4xMi01LjE3QzI5LjA4IDU5IDM5IDU5IDUxIDU5aDIxLjgzeiIvPjwvc3ZnPg==" x="406" y="137" width="24" height="24"><title>TypeScript</title></image>
 </g>
 <g class="slideL" style="animation-delay:0.42s">
@@ -156,9 +156,9 @@
 </g>
 <g class="slideL" style="animation-delay:0.52s">
   <rect x="60" y="214" width="370" height="10" rx="5" fill="#0a1e3a" stroke="#38bdf8" stroke-opacity="0.25"/>
-  <rect class="bar-fill" x="60" y="214" width="104" height="10" rx="5" fill="#0175C2" filter="url(#anaGlow)" style="animation-delay:0.65s"/>
+  <rect class="bar-fill" x="60" y="214" width="103" height="10" rx="5" fill="#0175C2" filter="url(#anaGlow)" style="animation-delay:0.65s"/>
   <g clip-path="url(#barClip2)"><rect class="shine" x="60" y="214" width="80" height="10" fill="url(#anaShine)" style="animation-delay:1.00s"/></g>
-  <circle class="tip" cx="164" cy="219" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:0.50s"/>
+  <circle class="tip" cx="163" cy="219" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:0.50s"/>
 </g>
 <!-- ROW 3 : JavaScript 10.0% -->
 <clipPath id="barClip3"><rect x="60" y="262" width="370" height="10" rx="5"/></clipPath>
@@ -171,9 +171,9 @@
 </g>
 <g class="slideL" style="animation-delay:0.62s">
   <rect x="60" y="262" width="370" height="10" rx="5" fill="#0a1e3a" stroke="#38bdf8" stroke-opacity="0.25"/>
-  <rect class="bar-fill" x="60" y="262" width="68" height="10" rx="5" fill="#F7DF1E" filter="url(#anaGlow)" style="animation-delay:0.75s"/>
+  <rect class="bar-fill" x="60" y="262" width="67" height="10" rx="5" fill="#F7DF1E" filter="url(#anaGlow)" style="animation-delay:0.75s"/>
   <g clip-path="url(#barClip3)"><rect class="shine" x="60" y="262" width="80" height="10" fill="url(#anaShine)" style="animation-delay:1.20s"/></g>
-  <circle class="tip" cx="128" cy="267" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:0.80s"/>
+  <circle class="tip" cx="127" cy="267" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:0.80s"/>
 </g>
 <!-- ROW 4 : HTML 6.7% -->
 <clipPath id="barClip4"><rect x="60" y="310" width="370" height="10" rx="5"/></clipPath>
@@ -201,9 +201,9 @@
 </g>
 <g class="slideL" style="animation-delay:0.82s">
   <rect x="60" y="358" width="370" height="10" rx="5" fill="#0a1e3a" stroke="#38bdf8" stroke-opacity="0.25"/>
-  <rect class="bar-fill" x="60" y="358" width="44" height="10" rx="5" fill="#1572B6" filter="url(#anaGlow)" style="animation-delay:0.95s"/>
+  <rect class="bar-fill" x="60" y="358" width="43" height="10" rx="5" fill="#1572B6" filter="url(#anaGlow)" style="animation-delay:0.95s"/>
   <g clip-path="url(#barClip5)"><rect class="shine" x="60" y="358" width="80" height="10" fill="url(#anaShine)" style="animation-delay:1.60s"/></g>
-  <circle class="tip" cx="104" cy="363" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:1.40s"/>
+  <circle class="tip" cx="103" cy="363" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:1.40s"/>
 </g>
 <!-- ROW 6 : PLpgSQL 3.2% -->
 <clipPath id="barClip6"><rect x="60" y="406" width="370" height="10" rx="5"/></clipPath>
@@ -250,13 +250,13 @@
   <g clip-path="url(#barClip8)"><rect class="shine" x="470" y="214" width="80" height="10" fill="url(#anaShine)" style="animation-delay:2.20s"/></g>
   <circle class="tip" cx="490" cy="219" r="3" fill="#ffffff" filter="url(#anaGlow)" style="animation-delay:2.30s"/>
 </g>
-<!-- ROW 9 : Astro 0.5% -->
+<!-- ROW 9 : Astro 0.4% -->
 <clipPath id="barClip9"><rect x="470" y="262" width="370" height="10" rx="5"/></clipPath>
 <g class="slideR" style="animation-delay:1.10s">
   <text x="470" y="254" class="rank">09</text>
   <circle cx="494" cy="250" r="4.5" fill="#38bdf8" filter="url(#anaGlow)"/>
   <text x="508" y="254" class="stat-label">ASTRO</text>
-  <text x="808" y="254" text-anchor="end" class="pct">0.5%</text>
+  <text x="808" y="254" text-anchor="end" class="pct">0.4%</text>
   <rect x="816" y="233" width="24" height="24" rx="7" fill="#38bdf8" stroke="#38bdf8" stroke-opacity="0.5"/>
   <text x="828" y="249" text-anchor="middle" class="logo-txt" fill="#04121f" font-size="8">AST</text>
 </g>
