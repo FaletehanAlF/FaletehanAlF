@@ -24,13 +24,21 @@
 
 <div align="center">
 
-## Unduh Aplikasi Android
+<img
+  width="150"
+  src="https://raw.githubusercontent.com/FaletehanAlF/Spoth-UMKM-Frontend/main/assets/icons/spoth-umkm-logo.png"
+  alt="Logo SPOTH UMKM"
+/>
 
-### [SPOTH UMKM v1.0.0](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
+## SPOTH UMKM
 
-Buka tautan di browser HP, unduh APK, lalu pasang. Tanpa Play Store.
+**Sewa lapak usaha harian, mingguan, atau bulanan. Tanpa kontrak panjang.**
 
-[![Unduh APK](https://img.shields.io/badge/Unduh%20APK-SPOTH%20UMKM-2EA043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
+Tersedia untuk Android. Buka tautan di browser HP, unduh APK, lalu pasang.
+
+[![Unduh APK Android](https://img.shields.io/badge/Unduh%20APK%20Android-SPOTH%20UMKM%20v1.0.0-2EA043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
+
+[Lihat kode](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend) · [API](https://github.com/FaletehanAlF/Spoth-UMKM-Backend)
 
 </div>
 
