@@ -24,6 +24,20 @@
 
 <div align="center">
 
+## Unduh Aplikasi Android
+
+### [SPOTH UMKM v1.0.0](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
+
+Buka tautan di browser HP, unduh APK, lalu pasang. Tanpa Play Store.
+
+[![Unduh APK](https://img.shields.io/badge/Unduh%20APK-SPOTH%20UMKM-2EA043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
+
+</div>
+
+---
+
+<div align="center">
+
 <img
   width="100%"
   src="about.svg"
