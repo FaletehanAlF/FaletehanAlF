@@ -25,28 +25,6 @@
 <div align="center">
 
 <img
-  width="150"
-  src="https://raw.githubusercontent.com/FaletehanAlF/Spoth-UMKM-Frontend/main/assets/icons/spoth-umkm-logo.png"
-  alt="Logo SPOTH UMKM"
-/>
-
-## SPOTH UMKM
-
-**Sewa lapak usaha harian, mingguan, atau bulanan. Tanpa kontrak panjang.**
-
-Tersedia untuk Android. Buka tautan di browser HP, unduh APK, lalu pasang.
-
-[![Unduh APK Android](https://img.shields.io/badge/Unduh%20APK%20Android-SPOTH%20UMKM%20v1.0.0-2EA043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend/releases/latest)
-
-[Lihat kode](https://github.com/FaletehanAlF/Spoth-UMKM-Frontend) · [API](https://github.com/FaletehanAlF/Spoth-UMKM-Backend)
-
-</div>
-
----
-
-<div align="center">
-
-<img
   width="100%"
   src="about.svg"
   alt="About Faletehan Al Farabi"
